@@ -1,0 +1,25 @@
+Banking System in C
+
+Description
+
+A simple Banking System developed using C programming.
+
+Features
+
+- Create Account
+- Deposit Money
+- Withdraw Money
+- Check Account Balance
+- Exit
+
+Concepts Used
+
+- C Programming
+- Switch Case
+- Loops
+- Functions
+- Conditional Statements
+
+Author
+
+CodeAlpha Internship Project – Task 4
